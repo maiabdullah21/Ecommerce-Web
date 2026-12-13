@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/ApplicationCoreLayer/">
+    <Project Path="E Commerce.Domain/E Commerce.Domain.csproj" Id="54749181-15b7-4f41-a1be-6b7d3a5d9b3a" />
+    <Project Path="E Commerce.Services Abstraction/E Commerce.Services Abstraction.csproj" Id="26ddbccc-46d3-4c66-bb08-0787a3dd2bf4" />
+    <Project Path="E Commerce.Services/E Commerce.Services.csproj" Id="a8d5c64a-2df2-47d1-8df8-a607d9ea8b8b" />
+  </Folder>
+  <Folder Name="/InfrastructureLayer/">
+    <Project Path="E Commerce.Persistence/E Commerce.Persistence.csproj" Id="2d29ba2b-73b8-4660-b1b2-5a4a0c0ad3b7" />
+  </Folder>
+  <Folder Name="/PresentationLayer/">
+    <Project Path="E Commerce.Presentation/E Commerce.Presentation.csproj" Id="5451b281-6b37-42d8-b6c6-3f16dde4fbe6" />
+    <Project Path="Ecommerce.web/Ecommerce.web.csproj" />
+  </Folder>
+  <Project Path="E Commerce.Shared/E Commerce.Shared.csproj" Id="aac0babf-7060-4759-a0cd-33d058dc6e1c" />
+</Solution>
